@@ -2,7 +2,7 @@
 title: 'SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond'
 collection: publications
 permalink: /publication/2025-synlogic/
-date: "2025"
+year: "2025"
 order: 6
 venue: 'arXiv'
 publication_category: manuscripts

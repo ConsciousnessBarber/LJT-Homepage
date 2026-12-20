@@ -2,7 +2,7 @@
 title: 'On the Universal Truthfulness Hyperplane Inside LLMs'
 collection: publications
 permalink: /publication/2024-universal-truthfulness-hyperplane/
-date: "2024"
+year: "2024"
 order: 4
 venue: 'EMNLP 2024'
 publication_category: conferences

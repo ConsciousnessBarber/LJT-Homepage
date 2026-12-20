@@ -2,7 +2,7 @@
 title: 'C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models'
 collection: publications
 permalink: /publication/2023-ceval/
-date: "2023"
+year: "2023"
 order: 2
 venue: 'NeurIPS 2023'
 publication_category: conferences

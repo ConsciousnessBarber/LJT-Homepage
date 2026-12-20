@@ -2,7 +2,7 @@
 title: 'In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation'
 collection: publications
 permalink: /publication/2024-in-context-sharpness-as-alerts/
-date: "2024"
+year: "2024"
 order: 3
 venue: 'ICML 2024'
 publication_category: conferences

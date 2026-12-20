@@ -2,7 +2,7 @@
 title: 'On the Perception Bottleneck of VLMs for Chart Understanding'
 collection: publications
 permalink: /publication/2025-perception-bottleneck-vlms-chart-understanding/
-date: "2025"
+year: "2025"
 order: 5
 venue: 'arXiv'
 publication_category: manuscripts
