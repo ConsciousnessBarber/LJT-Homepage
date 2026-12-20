@@ -27,8 +27,6 @@ I am **Junteng Liu**, a first-year Ph.D. candidate at the HKUST NLP Group at the
 
 ## Skills and Research Interests
 
-The research areas and interests recorded in memory are:
-
 - Natural Language Processing
 - Machine Learning
 - LLM Reasoning and Reinforcement Learning
