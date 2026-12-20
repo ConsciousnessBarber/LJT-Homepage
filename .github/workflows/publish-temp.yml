@@ -1,0 +1,45 @@
+name: Publish Temporary Build
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: ruby/setup-ruby@v1.328.0
+        with:
+          ruby-version: '3.1'
+          bundler-cache: true
+      - run: bundle exec jekyll build --baseurl "/LJT-Homepage"
+        env:
+          JEKYLL_ENV: production
+      - run: touch _site/.nojekyll
+      - name: Publish to gh-pages
+        run: |
+          cd _site
+          git init
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -m "Build Jekyll site"
+          git branch -M gh-pages
+          git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          git push --force origin gh-pages
+      - name: Check Pages status
+        uses: actions/github-script@v7
+        with:
+          script: |
+            try {
+              const result = await github.rest.repos.getPagesSite({
+                owner: context.repo.owner,
+                repo: context.repo.repo
+              });
+              core.info(`Pages enabled: ${result.data.html_url}`);
+            } catch (error) {
+              core.warning(`Pages status: ${error.status} ${error.message}`);
+            }
